@@ -120,9 +120,9 @@ And some prompts to try when you are asking in the moment:
 - "Before you install anything, tell me which Python you are about to use."
 - "Use the existing .venv. If you think we need a new one, ask me first."
 
-Now that you have your virtual environment created you can go ahead, `pip install` all things and start coding. ☺️
-
 ---
+
+Now that you have your virtual environment created you can go ahead, `pip install` all things and start coding. ☺️
 
 ## Links
 

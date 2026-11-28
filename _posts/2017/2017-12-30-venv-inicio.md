@@ -65,9 +65,9 @@ $ source meuoutroenv/bin/activate
 
 Uma das vantagens de ter um módulo desses embutido na linguagem é não precisar instalar nada mais para conseguir criar ambientes virtuais. Pra galera evita instalar coisas extras no computador como eu isso é fantástico.
 
-## Ambientes virtuais em Python e IA
+## Ambientes virtuais em Python na era da IA
 
-Quando você pede para um agente de IA instalar um pacote, ele roda `pip install` com o primeiro Python que encontra. Se nenhum ambiente virtual estiver ativo, esse Python é o do sistema. Numa máquina Linux com uma instalação recente de Python, a instalação do pacote pode ser recusada:
+Quando você pede pra um agente de IA instalar um pacote, ele roda `pip install` com o primeiro Python que encontra. Se nenhum ambiente virtual estiver ativo, esse Python é o do sistema. Numa máquina Linux com uma instalação recente de Python, a instalação do pacote pode ser recusada:
 
 ``` console
 $ python3 -m pip install requests
@@ -94,7 +94,7 @@ Dentro de um ambiente virtual ativo, o primeiro comando imprime um caminho que t
 
 ### O que o agente deve fazer
 
-Se você está trabalhando com um harness ou um agente, o assistente ainda deve seguir as boas práticas de ambientes virtuais. Os passos são mais ou menos estes:
+Se você está trabalhando com um harness ou um agente, o assistente ainda deve seguir as boas práticas de ambientes virtuais. Os passos são mais ou menos esses:
 
 1. Procurar uma pasta `.venv` no projeto antes de criar qualquer coisa.
 2. Se ela existir, usar essa. Se não existir, criar com `python -m venv .venv`.
@@ -103,7 +103,7 @@ Se você está trabalhando com um harness ou um agente, o assistente ainda deve 
 5. Nunca instalar fora de um ambiente virtual, e nunca adicionar `--break-system-packages` para contornar o erro acima.
 6. Manter o `.venv` fora do git, adicionando-o ao `.gitignore`.
 
-Escreva isso uma vez, no seu `AGENTS.md`:
+Escreva isso uma vez só no seu `AGENTS.md`:
 
 ``` markdown
 ## Ambiente Python
@@ -115,15 +115,15 @@ Escreva isso uma vez, no seu `AGENTS.md`:
 - O `.venv` fica no `.gitignore`.
 ```
 
-E alguns prompts para você testar na hora:
+E alguns prompts para você usar na sua próxima conversa com o agente:
 
 - "Crie um ambiente virtual para este projeto em .venv com o módulo venv do Python, e depois instale as dependências."
 - "Antes de instalar qualquer coisa, me diga qual Python você vai usar."
 - "Use o .venv que já existe. Se você achar que precisamos de um novo, me pergunte primeiro."
 
-E agora só fazer `pip install` e começar com os códigos ☺️
-
 ---
+
+E agora só fazer `pip install` e começar com os códigos ☺️
 
 ## Links
 
