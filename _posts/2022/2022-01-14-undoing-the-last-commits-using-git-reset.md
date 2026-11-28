@@ -118,19 +118,19 @@ Before finishing this pro tip I want to leave a recommendation: it is a good pra
 Below you can find some [Git study cards to help you remember these commands and shortcuts](https://gitfichas.com):
 
 {% assign ficha_url = "https://gitfichas.com/en/013?utm_source=blog" %}
-{% assign ficha_img = "https://gitfichas.com/assets/img/mermaid/013-en.svg" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/013-en.svg" %}
 {% assign ficha_title = "GitFicha #013" %}
 {% assign ficha_description = "What is HEAD?" %}
 {% include ficha.html %}
 
 {% assign ficha_url = "https://gitfichas.com/en/036?utm_source=blog" %}
-{% assign ficha_img = "https://gitfichas.com/assets/img/mermaid/036-en.svg" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/036-en.svg" %}
 {% assign ficha_title = "GitFicha #036" %}
 {% assign ficha_description = "git reset HEAD\~3" %}
 {% include ficha.html %}
 
 {% assign ficha_url = "https://gitfichas.com/en/037?utm_source=blog" %}
-{% assign ficha_img = "https://gitfichas.com/assets/img/mermaid/037-en.svg" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/037-en.svg" %}
 {% assign ficha_title = "GitFicha #037" %}
 {% assign ficha_description = "git reset HEAD^" %}
 {% include ficha.html %}

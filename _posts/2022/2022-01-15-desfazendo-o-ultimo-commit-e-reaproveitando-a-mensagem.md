@@ -95,13 +95,13 @@ Por fim, se você quiser editar a mensagem, você deve usar a flag `-c` no lugar
 ## GitFichas
 
 {% assign ficha_url = "https://gitfichas.com/projects/038?utm_source=blog" %}
-{% assign ficha_img = "https://gitfichas.com/assets/img/mermaid/038.svg" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/038.svg" %}
 {% assign ficha_title = "GitFicha #038" %}
 {% assign ficha_description = "git reset HEAD^ --soft" %}
 {% include ficha.html %}
 
 {% assign ficha_url = "https://gitfichas.com/projects/039?utm_source=blog" %}
-{% assign ficha_img = "https://gitfichas.com/assets/img/mermaid/039.svg" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/039.svg" %}
 {% assign ficha_title = "GitFicha #039" %}
 {% assign ficha_description = "git commit -C ORIG_HEAD" %}
 {% include ficha.html %}

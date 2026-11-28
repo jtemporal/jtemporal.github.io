@@ -67,13 +67,13 @@ It's worth mentioning that just like [`git stash pop`](https://jtemporal.com/usi
 ## GitFichas | GitStudyCards
 
 {% assign ficha_url = "https://gitfichas.com/en/045?utm_source=blog" %}
-{% assign ficha_img = "https://gitfichas.com/assets/img/mermaid/045-en.svg" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/045-en.svg" %}
 {% assign ficha_title = "GitFicha #045" %}
 {% assign ficha_description = "git stash drop" %}
 {% include ficha.html %}
 
 {% assign ficha_url = "https://gitfichas.com/en/043?utm_source=blog" %}
-{% assign ficha_img = "https://gitfichas.com/assets/img/mermaid/043-en.svg" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/043-en.svg" %}
 {% assign ficha_title = "GitFicha #043" %}
 {% assign ficha_description = "git stash list" %}
 {% include ficha.html %}

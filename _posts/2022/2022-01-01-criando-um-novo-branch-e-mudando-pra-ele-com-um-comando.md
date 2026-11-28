@@ -85,13 +85,13 @@ Se você está organizando o seu fluxo no Git, talvez também goste de saber com
 Abaixo você encontra [duas GitFichas pra te ajudar a lembrar desses atalhos](https://gitfichas.com):
 
 {% assign ficha_url = "https://gitfichas.com/projects/014?utm_source=blog" %}
-{% assign ficha_img = "https://gitfichas.com/assets/img/mermaid/014.svg" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/014.svg" %}
 {% assign ficha_title = "GitFicha #014" %}
 {% assign ficha_description = "git checkout -b nome" %}
 {% include ficha.html %}
 
 {% assign ficha_url = "https://gitfichas.com/projects/035?utm_source=blog" %}
-{% assign ficha_img = "https://gitfichas.com/assets/img/mermaid/035.svg" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/035.svg" %}
 {% assign ficha_title = "GitFicha #035" %}
 {% assign ficha_description = "git switch -c nome" %}
 {% include ficha.html %}

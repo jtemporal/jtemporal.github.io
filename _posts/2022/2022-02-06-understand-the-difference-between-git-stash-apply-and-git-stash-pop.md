@@ -80,13 +80,13 @@ The important part is that now you understand the difference between one and the
 ## GitFichas | GitStudyCards
 
 {% assign ficha_url = "https://gitfichas.com/en/045?utm_source=blog" %}
-{% assign ficha_img = "https://gitfichas.com/assets/img/mermaid/045-en.svg" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/045-en.svg" %}
 {% assign ficha_title = "GitFicha #045" %}
 {% assign ficha_description = "git stash drop" %}
 {% include ficha.html %}
 
 {% assign ficha_url = "https://gitfichas.com/en/044?utm_source=blog" %}
-{% assign ficha_img = "https://gitfichas.com/assets/img/mermaid/044-en.svg" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/044-en.svg" %}
 {% assign ficha_title = "GitFicha #044" %}
 {% assign ficha_description = "git stash pop" %}
 {% include ficha.html %}

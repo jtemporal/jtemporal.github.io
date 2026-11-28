@@ -87,7 +87,7 @@ Com isso agora você sabe alterar ou corrigir a origem de um branch, caso queira
 Abaixo você pode ver uma ficha que pode te ajudar a lembrar do comando `git rebase --onto`:
 
 {% assign ficha_url = "https://gitfichas.com/projects/028?utm_source=blog" %}
-{% assign ficha_img = "https://gitfichas.com/assets/img/mermaid/028.svg" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/028.svg" %}
 {% assign ficha_title = "GitFicha #028" %}
 {% assign ficha_description = "git rebase --onto" %}
 {% include ficha.html %}

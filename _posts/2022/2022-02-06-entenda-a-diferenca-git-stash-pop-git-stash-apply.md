@@ -80,13 +80,13 @@ O importante é que agora você entende a diferença entre um e outro e não pre
 ## GitFichas
 
 {% assign ficha_url = "https://gitfichas.com/projects/044?utm_source=blog" %}
-{% assign ficha_img = "https://gitfichas.com/assets/img/mermaid/046.svg" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/046.svg" %}
 {% assign ficha_title = "GitFicha #046" %}
 {% assign ficha_description = "git stash drop" %}
 {% include ficha.html %}
 
 {% assign ficha_url = "https://gitfichas.com/projects/044?utm_source=blog" %}
-{% assign ficha_img = "https://gitfichas.com/assets/img/mermaid/044.svg" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/044.svg" %}
 {% assign ficha_title = "GitFicha #044" %}
 {% assign ficha_description = "git stash pop" %}
 {% include ficha.html %}
