@@ -40,6 +40,12 @@
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') setMenuOpen(false);
     });
+
+    document.addEventListener('click', function (event) {
+      if (!toggle.contains(event.target) && !menu.contains(event.target)) {
+        setMenuOpen(false);
+      }
+    });
   }
 
   if (langToggle && langMenu) {
