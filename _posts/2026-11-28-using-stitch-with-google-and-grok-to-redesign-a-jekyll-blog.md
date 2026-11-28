@@ -184,7 +184,7 @@ But I basically added the new repo to the list of repositories Netlify had acces
 
 ![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/github-netlify-repo-access-updated.webp)
 
-With that fixed I went on to link the repo in the blog project I have on Netlify. So I went and linked the new repo and triggered the Deploy… and it failed.
+With that fixed I went on to link the repo in the blog project I have on Netlify. So I went and linked the new repo and triggered the Deploy… and it failed. Which was the second problem.
 
 ![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/netlify-deploy-failed.webp)
 
