@@ -1,7 +1,7 @@
 ---
 bookbanner: true
 comments: true
-date: 2026-12-05T05:00:00+00:00
+date: 2026-11-28 17:00:00 -0500
 description: "How I used Stitch with Google to design a new look for my Jekyll blog and Grok to build it, plus the Netlify migration hiccups along the way."
 image: /images/covers/ai.webp
 lang: en
