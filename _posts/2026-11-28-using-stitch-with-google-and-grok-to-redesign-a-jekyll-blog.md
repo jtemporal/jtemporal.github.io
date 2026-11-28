@@ -60,7 +60,7 @@ Over the past years, I changed the template I was using a lot! From implementing
 
 There's no discussion about it: we are in the age of AI and new tools show up every day. My favourite new tool of the moment is [Stitch with Google](https://stitch.withgoogle.com/). Stitch is a Google tool that helps turn prompts, screenshots, and design ideas into visual mockups. It was Stitch that helped me make [My Yarn Stash](https://myyarnstash.app) look like [it had a designer](https://jtemporal.com/ai-powered-development-workflow/#functional-first-pretty-later-because-im-not-a-designer) when it was only me and Claude working on it.
 
-Quick recap of how that went: my first try was asking Stitch to redesign the working app from its link, and it made something pretty that didn't look like my product. What I eventually figured out worked was writing the branding guidelines down first and then giving Stitch screenshots of the app plus the branding document. Giving the tool direction first is a lesson can probably sum up my whole year.
+Quick recap of how that went: my first try was asking Stitch to redesign the working app from its link, and it made something pretty that didn't look like my product. What I eventually figured out worked was writing the branding guidelines down first and then giving Stitch screenshots of the app plus the branding document. Giving the tool direction first is a lesson that can probably sum up my whole year.
 
 I always wanted to build a template for my own blog with all the prerequisites I wanted while keeping the same Jekyll engine for simplicity's sake, but making it more modern. And there's no time like the present. Of course I'll also have my favourite AI companions: Claude for some planning and decision making, and Grok with Composer for implementation.
 
@@ -160,7 +160,7 @@ Getting the site working locally was only part of the migration. The real test w
 With the site functional and without any visible problems from my interactions and adjustments, I asked:
 
 ```txt
-cool now I think is time to deploy this to Netlify and remove the old blog from there... let's work migrating it, let me know what I need to do?
+cool now I think it is time to deploy this to Netlify and remove the old blog from there... let's work migrating it, let me know what I need to do?
 ```
 
 And Grok gave me all the details about what to do:
