@@ -17,29 +17,29 @@ author_note: false
 How I went from this
 
 <div style="display: flex; justify-content: space-between;">
-    <img src="/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-02-02-8.10.26-am.webp" width="48%" alt="">
-    <img src="/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-02-02-8.10.40-am.webp" width="48%" alt="">
+    <img src="/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/old-blog-home-cards.webp" width="48%" alt="">
+    <img src="/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/old-blog-series-page.webp" width="48%" alt="">
 </div>
 
 and this
 
 <div style="display: flex; justify-content: space-between;">
-    <img src="/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-02-02-8.10.36-am.webp" width="48%" alt="">
-    <img src="/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-02-02-8.10.33-am.webp" width="48%" alt="">
+    <img src="/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/old-blog-talks-page.webp" width="48%" alt="">
+    <img src="/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/old-blog-books-page.webp" width="48%" alt="">
 </div>
 
 to this
 
 <div style="display: flex; justify-content: space-between;">
-    <img src="/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-07-01-12.02.30-pm.webp" width="48%" alt="">
-    <img src="/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-07-01-12.02.47-pm.webp" width="48%" alt="">
+    <img src="/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/new-blog-home-cards.webp" width="48%" alt="">
+    <img src="/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/new-blog-series-page.webp" width="48%" alt="">
 </div>
 
 and this
 
 <div style="display: flex; justify-content: space-between;">
-    <img src="/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-07-01-12.03.07-pm.webp" width="48%" alt="">
-    <img src="/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-07-01-12.03.18-pm.webp" width="48%" alt="">
+    <img src="/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/new-blog-talks-page.webp" width="48%" alt="">
+    <img src="/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/new-blog-books-page.webp" width="48%" alt="">
 </div>
 
 This is not a full tutorial or a perfect step-by-step. It is more of a behind-the-scenes look at how I used AI tools to rethink my blog, where they helped, where they got stuck, and where I still had to make the judgement calls and apply taste.
@@ -48,11 +48,11 @@ This is not a full tutorial or a perfect step-by-step. It is more of a behind-th
 
 My blog was born in 2016, but [it was a website first and a blog second](https://github.com/jtemporal/old-site). It was a place where people could find out about me and where I could make "public notes" about things I was learning:
 
-![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-06-29-10.17.39-am.webp)
+![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/original-2016-website-home.webp)
 
 Once I started getting into writing more, in 2019, I felt the need to shift focus [and make it a blog first](https://jtemporal.com/from-0-to-17-thousand-pageviews/). So I went with the cards layout you used to see:
 
-![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-02-02-8.10.26-am.webp)
+![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/old-blog-home-cards.webp)
 
 Over the past years, I changed the template I was using a lot! From implementing my own modules for language selection, this is a bilingual site after all, to bundling series of posts together. Then I even changed part of the styling so I could have more modern syntax highlighting. And now, after so many years, the change *itch* attacks again.
 
@@ -76,15 +76,15 @@ I want to update my site with a more modern look, this is a bilingual technical 
 
 Stitch then created a board, and offered the first few designs:
 
-![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-06-29-11.04.27-am.webp)
+![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/stitch-first-home-design-options.webp)
 
 I picked a few things I liked and asked for some adjustments here and there. I also gave it screenshots of specific pages and asked it to generate them for me using the same design like the about page:
 
-![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-06-29-11.08.26-am.webp)
+![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/stitch-about-page-redesign.webp)
 
 And the socials page:
 
-![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-06-29-11.09.08-am.webp)
+![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/stitch-socials-page-redesign.webp)
 
 So when we landed on a color scheme I liked, I asked it to create a design document. This is where I made a mistake: Stitch uses `DESIGN.md`, and I gave it my website instead of using the designs I generated. So let's say we went on a detour. It generated 4 design documents with the wrong colours, and even though I prompted a lot to try to correct my errors, it just got stuck.
 
@@ -93,17 +93,17 @@ So when we landed on a color scheme I liked, I asked it to create a design docum
 So after I realized it was going nowhere, instead of fighting against it I just selected the pages that had the colours I like and asked it to generate the design document from them, and we finally had a good result:
 
 <div style="display: flex; justify-content: space-between;">
-    <img src="/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-06-29-11.58.00-am.webp" width="48%" alt="">
-    <img src="/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-06-29-11.59.15-am.webp" width="48%" alt="">
+    <img src="/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/ethereal-ink-design-system-light.webp" width="48%" alt="">
+    <img src="/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/ethereal-ink-design-system-dark.webp" width="48%" alt="">
 </div>
 
 With the design ready I asked Stitch to re-create the leftover pages:
 
-![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-06-29-12.56.01-pm.webp)
+![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/stitch-generating-leftover-pages.webp)
 
 This helped me validate the design, and once those were ready I felt confident enough to start exporting some pages:
 
-![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-06-29-12.58.25-pm.webp)
+![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/stitch-exported-page-collection.webp)
 
 This collection of pages represents what I wanted my blog to look like, so then I did some cleaning: I removed all pages that didn't look like the design so I could avoid having double the work when trying to get AI to understand what was being asked.
 
@@ -133,23 +133,23 @@ The design is available inside the new blog folder under this directory: stitch_
 
 After studying the repo from the previous site, Grok understood more about the blog setup and generated a detailed plan of action.
 
-![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-06-29-8.00.23-pm.webp)
+![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/grok-studying-old-blog-repo.webp)
 
 Then *I did my part*: I carefully reviewed the plan it generated, looking for problems and blind spots from the AI, especially around historical knowledge I have about how my site works. But it pretty much nailed all the details.
 
-![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-06-29-8.02.17-pm.webp)
+![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/grok-jekyll-theme-migration-plan.webp)
 
 It mapped out the corresponding mockups from Stitch versus existing pages I had in the blog:
 
-![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-06-29-8.04.38-pm.webp)
+![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/stitch-mockups-to-jekyll-page-mapping.webp)
 
 When I first started this project in Stitch, I didn't have some pages I currently have, so there were no mockups for the Videos page, for example. But that shouldn't be a problem because I could add more mockups and work on the missing pages later. So I approved as it was.
 
-![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-06-29-8.34.27-pm.webp)
+![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/grok-plan-approved-phase-1.webp)
 
 Then Grok went to work, asking for permissions here and there. Once it finished what it was doing, I asked it to run the server for me:
 
-![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-06-29-9.01.58-pm.webp)
+![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/grok-local-preview-server-running.webp)
 
 As expected: I still needed to adjust a few things. After some back and forth between me and Grok, and adjusting details here and there, the site was finally in a good enough spot.
 
@@ -165,7 +165,7 @@ cool now I think it is time to deploy this to Netlify and remove the old blog fr
 
 And Grok gave me all the details about what to do:
 
-![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-07-01-10.55.56-am.webp)
+![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/grok-netlify-migration-plan.webp)
 
 Here's the quick list of steps (if you want the full list [I logged the response in this gist](https://gist.github.com/jtemporal/e5d722f01b28915e0ff116077e1d65ec)):
 
@@ -176,17 +176,17 @@ Here's the quick list of steps (if you want the full list [I logged the response
 
 But let's just say it wasn't as simple as the steps made it out to be. Spoiler alert: I faced 2 issues. The first problem: A long time ago when I set up Netlify for the first time I only gave it access to the repos it absolutely needed:
 
-![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-07-01-11.00.18-am.webp)
+![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/netlify-limited-repo-list.webp)
 
 That means that I couldn't see my new repo, so I needed to adjust that configuration again. This is configured on GitHub's side, so if you did the same thing I did, here's a [more detailed step by step](https://jtemporal.com/giving-netlify-access-to-a-new-github-repo/) blog post on updating the list of repos Netlify has access to.
 
 But I basically added the new repo to the list of repositories Netlify had access to within GitHub, as you can see below:
 
-![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-07-01-11.07.23-am.webp)
+![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/github-netlify-repo-access-updated.webp)
 
 With that fixed I went on to link the repo in the blog project I have on Netlify. So I went and linked the new repo and triggered the Deploy… and it failed.
 
-![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-07-01-12.10.45-pm.webp)
+![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/netlify-deploy-failed.webp)
 
 The good side is Netlify keeps the previous deploy alive, so I don't have to worry about my site being down, but I still need to fix the situation. I went into the failed step and found the first error and copied the log from there. Then I pasted the error into Grok and said the deploy failed:
 
@@ -209,7 +209,7 @@ The useful part here wasn't just the fix. It was that Grok looked at what used t
 
 This time the deploy happened without a hitch:
 
-![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-07-01-12.29.20-pm.webp)
+![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/netlify-deploy-published.webp)
 
 And the result you see live now!
 
@@ -217,11 +217,11 @@ And the result you see live now!
 
 Since my previous design didn't have a great score on the [PageSpeed test](https://pagespeed.web.dev), especially on accessibility, I thought I should do a check on the new one as well. Right after the deploy this was the evaluation for the site:
 
-![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-07-01-1.28.12-pm.webp)
+![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/pagespeed-scores-after-deploy.webp)
 
 So I asked Grok to look into it and the improvement was clear:
 
-![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/screenshot-2026-07-01-1.28.32-pm.webp)
+![](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/pagespeed-scores-after-improvements.webp)
 
 Both Performance and Accessibility improved quite a bit. Now I need to work on SEO to get it back to 100, but this will stay as a task for later since as I write this I have a blog post to publish and an old repo to deprecate.
 
