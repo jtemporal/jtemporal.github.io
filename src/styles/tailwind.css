@@ -10,18 +10,25 @@
     font-family: 'Material Symbols Outlined';
     font-weight: normal;
     font-style: normal;
+    font-size: 1em;
     line-height: 1;
     letter-spacing: normal;
     text-transform: none;
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
     white-space: nowrap;
-    overflow: hidden;
+    overflow: visible;
     width: 1em;
     height: 1em;
+    flex-shrink: 0;
     word-wrap: normal;
     direction: ltr;
     font-feature-settings: 'liga';
+    -webkit-font-feature-settings: 'liga';
     -webkit-font-smoothing: antialiased;
+    user-select: none;
   }
 
   html {
@@ -181,5 +188,109 @@
   .signature-invert-failed-demo img {
     -webkit-filter: invert(1);
     filter: invert(1) !important;
+  }
+}
+
+/* Header icons + compact navbar (320–1279px). Desktop (1280px+) unchanged. */
+.site-header-bar {
+  display: flex;
+  height: 5rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.site-header-brand {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 2rem;
+}
+.site-header-title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 1.125rem;
+  line-height: 1.25;
+}
+.site-header-primary-nav {
+  display: none;
+  align-items: center;
+  gap: 1.5rem;
+}
+.site-header-controls {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.5rem;
+}
+.site-header-lang {
+  flex-shrink: 0;
+  white-space: nowrap;
+  padding: 0.375rem 0.5rem;
+}
+.site-header-lang-label {
+  white-space: nowrap;
+}
+.site-header-lang-flag {
+  display: none;
+}
+.site-header-controls button:focus-visible,
+#mobile-nav-menu a:focus-visible,
+#lang-menu a:focus-visible {
+  outline: 2px solid #b80049;
+  outline-offset: 2px;
+}
+.dark .site-header-controls button:focus-visible,
+.dark #mobile-nav-menu a:focus-visible,
+.dark #lang-menu a:focus-visible {
+  outline-color: #ffb2be;
+}
+@media (min-width: 640px) {
+  .site-header-title {
+    font-size: 1.25rem;
+  }
+  .site-header-controls {
+    gap: 0.75rem;
+  }
+  .site-header-lang {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+  .site-header-lang-flag {
+    display: inline;
+  }
+}
+@media (min-width: 1280px) {
+  .site-header-title {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+  .site-header-primary-nav {
+    display: flex;
+  }
+  .site-header-menu-toggle,
+  .site-header-mobile-nav {
+    display: none !important;
+  }
+}
+
+@media (max-width: 359px) {
+  header .site-container {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+  .site-header-title {
+    font-size: 1rem;
+  }
+  .site-header-controls {
+    gap: 0.25rem;
+  }
+  .site-header-lang {
+    padding: 0.375rem;
+  }
+  .site-header-menu-toggle {
+    height: 2.25rem;
+    width: 2.25rem;
   }
 }

@@ -3,9 +3,9 @@
 {% endcomment %}
 
 <div class="relative">
-  <button id="lang-menu-toggle" type="button" class="flex items-center gap-1 rounded-full bg-surface-container px-3 py-1.5 font-label text-sm font-medium text-on-surface transition-colors hover:bg-surface-container-high dark:bg-inverse-surface dark:text-inverse-on-surface dark:hover:bg-outline-variant" aria-label="Language: {{ current_lang_config.name }}" aria-haspopup="listbox" aria-expanded="false" aria-controls="lang-menu">
+  <button id="lang-menu-toggle" type="button" class="site-header-lang flex items-center gap-1 rounded-full bg-surface-container font-label text-sm font-medium text-on-surface transition-colors hover:bg-surface-container-high dark:bg-inverse-surface dark:text-inverse-on-surface dark:hover:bg-outline-variant" aria-label="Language: {{ current_lang_config.name }}" aria-haspopup="listbox" aria-expanded="false" aria-controls="lang-menu">
     <span class="material-symbols-outlined text-lg" aria-hidden="true">language</span>
-    <span>{{ current_lang_config.flag }} {{ current_lang_config.code | upcase }}</span>
+    <span class="site-header-lang-label"><span class="site-header-lang-flag">{{ current_lang_config.flag }}&nbsp;</span>{{ current_lang_config.code | upcase }}</span>
     <span class="material-symbols-outlined text-sm" aria-hidden="true">expand_more</span>
   </button>
 
