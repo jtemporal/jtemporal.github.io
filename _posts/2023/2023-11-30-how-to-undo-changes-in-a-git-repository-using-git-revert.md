@@ -90,3 +90,11 @@ In this pro tip you learned that
 - You can revert multiple commits by running `git revert` for each commit in succession.
 
 Now go forth and reverse changes in your repo.
+
+## GitFichas
+
+{% assign ficha_url = "https://gitfichas.com/en/060?utm_source=blog" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/060-en.svg" %}
+{% assign ficha_title = "GitFicha #060" %}
+{% assign ficha_description = "git revert 09c6d68" %}
+{% include ficha.html %}

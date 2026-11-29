@@ -43,3 +43,11 @@ Agora se criarmos o arquivo `.gitkeep` dentro do `diretorio1` o git mostra que h
 ![exemplo 2](/images/gitkeep-exemplo-fig-2.webp)
 
 Com isso você consegue ver o funcionamento do `.gitkeep` e caso queira ver na prática esse exemplo está disponível [nesse repositório do GitHub](https://github.com/jtemporal/exemplo-pastas).
+
+## GitFichas
+
+{% assign ficha_url = "https://gitfichas.com/projects/062?utm_source=blog" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/062.svg" %}
+{% assign ficha_title = "GitFicha #062" %}
+{% assign ficha_description = "O que é o arquivo .gitkeep" %}
+{% include ficha.html %}

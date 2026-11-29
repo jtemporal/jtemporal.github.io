@@ -72,3 +72,17 @@ or if you prefer to edit the commit message in the text editor:
 ~~~
 
 And that's it. This is enough to force the build process again. Cool, right? 😜
+
+## GitFichas
+
+{% assign ficha_url = "https://gitfichas.com/en/051?utm_source=blog" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/051-en.svg" %}
+{% assign ficha_title = "GitFicha #051" %}
+{% assign ficha_description = "git commit --allow-empty" %}
+{% include ficha.html %}
+
+{% assign ficha_url = "https://gitfichas.com/en/065?utm_source=blog" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/065-en.svg" %}
+{% assign ficha_title = "GitFicha #065" %}
+{% assign ficha_description = "git commit --allow-empty -m 'text'" %}
+{% include ficha.html %}
