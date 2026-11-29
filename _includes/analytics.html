@@ -15,8 +15,10 @@
       gtag('config', '{{ site.ga4_id }}');
     }
 
-    // Defer GA until the browser is idle, first interaction, or a short timeout.
-    // Keeps analytics without competing with first paint / main-thread work.
+    /* Defer GA until the browser is idle, first interaction, or a short timeout.
+       Keeps analytics without competing with first paint / main-thread work.
+       Use block comments only: the compress layout joins this script onto one
+       line, so a // comment would swallow the rest of it. */
     function schedule() {
       if ('requestIdleCallback' in window) {
         requestIdleCallback(loadGA4, { timeout: 4000 });
