@@ -17,12 +17,6 @@ translations:
 author_note: false
 ---
 
----
-
-Author note: You can [read this post in English here](https://jtemporal.com/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/).
-
----
-
 Como eu saí disso
 
 <div style="display: flex; justify-content: space-between;">
