@@ -11,6 +11,9 @@ related: false
 tags:
 - geral
 title: "Using Stitch with Google and Grok to redesign a Jekyll blog"
+translations:
+- lang: pt
+  url: /usando-stitch-com-google-e-grok-pra-redesenhar-um-blog-em-jekyll
 author_note: false
 ---
 
