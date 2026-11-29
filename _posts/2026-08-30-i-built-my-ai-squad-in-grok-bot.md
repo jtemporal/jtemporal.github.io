@@ -120,7 +120,7 @@ So basically the bots released me to work on the creative side of my writing and
 
 ## You are never as fast as AI
 
-As the overseer of all bots, I can also become a bottleneck in my own workflow. I also asked Dorothea (CoS) to ping me whenever she needs me to give input, and assign tasks to keep the other bots from sitting idle. That way even if I can't immediately follow up the bots can still get other things done.
+As the overseer of all bots, I can also become a bottleneck in my own workflow. I also asked Dorothea (CoS) to ping me whenever she needs me to give input, and assign tasks to keep the other bots from getting idle. That way even if I can't immediately follow up the bots can still get other things done.
 
 ---
 
