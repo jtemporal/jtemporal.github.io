@@ -83,17 +83,17 @@ Eu comecei dando pro Stitch um monte de imagens do meu site atual e aí eu disse
 Quero atualizar o meu site com um visual mais moderno, este é um blog técnico bilíngue, estas são as páginas principais. Quero ter modo escuro e modo claro e continuar com o layout de cards
 ```
 
-(Detalhe que o prompt original que eu usei foi em Inglês e você pode encontrar o prompt original mudando a língua aqui no site na barra de navegação. Aqui eu traduzi o prompt para facilitar a leitura e a escrita do post, porém eu não posso garantir que o Stitch vá funcionar dando prompts em português).
+(Detalhe que o prompt original que eu usei foi em inglês e você pode encontrar o prompt original mudando a língua aqui no site na barra de navegação. Aqui eu traduzi o prompt para facilitar a leitura e a escrita do post, porém eu não posso garantir que o Stitch vá funcionar dando prompts em português).
 
 O Stitch então criou um board e ofereceu os primeiros designs:
 
 ![Um board do Stitch com os primeiros mockups da home: um layout em modo claro e três opções em modo escuro.](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/stitch-first-home-design-options.webp)
 
-Eu escolhi algumas coisas que eu gostei e pedi uns ajustes aqui e ali. Também dei prints de páginas específicas e pedi pra ele gerar elas pra mim no mesmo design, como a página about:
+Eu escolhi algumas coisas que eu gostei e pedi uns ajustes aqui e ali. Também dei prints de páginas específicas e pedi pra ele gerar elas pra mim no mesmo design, como a página sobre:
 
 ![Lado a lado: a página About antiga ao lado do redesenho em modo escuro do Stitch para a mesma página.](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/stitch-about-page-redesign.webp)
 
-E a página socials:
+E a página de redes sociais:
 
 ![Lado a lado: a página Socials antiga ao lado do redesenho mais escuro e mais estruturado do Stitch.](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/stitch-socials-page-redesign.webp)
 
@@ -154,7 +154,7 @@ Ele mapeou os mockups do Stitch em relação às páginas que eu já tinha no bl
 
 ![Um diagrama ligando cada mockup do Stitch às páginas e layouts correspondentes no Jekyll.](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/stitch-mockups-to-jekyll-page-mapping.webp)
 
-Quando eu comecei esse projeto no Stitch, eu ainda não tinha algumas páginas que tenho hoje, então não havia mockup da página de Videos, por exemplo. Mas isso não deveria ser um problema, porque eu podia adicionar mais mockups e trabalhar nas páginas que faltavam depois. Então eu aprovei como estava.
+Quando eu comecei esse projeto no Stitch, eu ainda não tinha algumas páginas que tenho hoje, então não havia mockup da página de Vídeos, por exemplo. Mas isso não deveria ser um problema, porque eu podia adicionar mais mockups e trabalhar nas páginas que faltavam depois. Então eu aprovei como estava.
 
 ![O Grok confirmando que o plano foi aprovado e começando a Phase 1 na pasta new-blog.](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/grok-plan-approved-phase-1.webp)
 
@@ -195,7 +195,7 @@ Mas no fundo eu só adicionei o repo novo à lista de repositórios que a Netlif
 
 ![O acesso de repositórios do GitHub pra Netlify, agora incluindo o repo new-blog numa lista curta de selecionados.](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/github-netlify-repo-access-updated.webp)
 
-Com isso resolvido, eu fui linkar o repo no projeto do blog que eu tenho na Netlify. Então eu linkei o repo novo e disparei o Deploy... e ele falhou. E esse foi o segundo problema.
+Com isso resolvido, eu fui linkar o repo no projeto do blog que eu tenho na Netlify. Então eu linkei o repo novo e disparei o deploy… e ele falhou. E esse foi o segundo problema.
 
 ![Um deploy da Netlify que falhou no jtemporal, com Initializing marcado como failed e os passos seguintes pulados.](/images/using-stitch-with-google-and-grok-to-redesign-a-jekyll-blog/netlify-deploy-failed.webp)
 
@@ -240,11 +240,11 @@ Tanto o Performance quanto o Accessibility melhoraram bastante. Agora eu preciso
 
 ## Aprendizados
 
-As ferramentas de IA ajudaram bastante, mas ainda precisou de pontos de checagem feitas por humanos.
+As ferramentas de IA ajudaram bastante, mas ainda precisou de pontos de checagem feitos por humanos.
 
 Com o Stitch, eu pude perceber quando o documento de design estava indo na direção errada e recomeçar o processo. Com o Grok, eu ainda tive que revisar o plano antes de aprovar a implementação. Depois disso, eu tive que decidir o que era "pronto", validar o site localmente, fazer o deploy e ter certeza de que a produção batia com o que eu via na minha máquina.
 
-Essa provavelmente foi a maior lição pra mim: a IA consegue andar com o trabalho, mas ainda precisa de contexto, revisão e uma definição clara do que é o “pronto".
+Essa provavelmente foi a maior lição pra mim: a IA consegue andar com o trabalho, mas ainda precisa de contexto, revisão e uma definição clara do que é o “pronto”.
 
 ## Recapitulando
 
