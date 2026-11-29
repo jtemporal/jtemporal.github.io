@@ -29,6 +29,12 @@ type: post
 
 Criar um branch novo no Git é um daqueles comandos do dia a dia que você roda sem pensar, até perceber que está digitando dois comandos quando um bastaria. Toda vez que você cria um branch, também precisa mudar para ele antes de começar a commitar, e existe um atalho que faz as duas coisas de uma vez. Nessa colinha eu vou te mostrar a forma tradicional de criar um branch e depois o meu atalho favorito para criar um e mudar para ele em um único comando.
 
+Prefere assistir? Aqui vai um vídeo sobre o mesmo tema:
+
+<center>
+<iframe style="max-width:100%; width:560px; aspect-ratio:16/9; height:auto;" src="https://www.youtube.com/embed/20cSnwf7co8" title="How to create a Git branch and switch in one command" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</center>
+
 ## Formas tradicionais de criar um branch
 
 No Git é possível criar um branch. E mudar para ele usando a sequência de comandos a seguir:
