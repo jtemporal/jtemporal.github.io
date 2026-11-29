@@ -23,7 +23,7 @@ translations:
 type: post
 ---
 
-After a long conversation the other day about dependencies and environments reproducibility, I decided to make this post to talk about a very common file in Python projects that I see all around: the requirements.txt.
+After a long conversation the other day about dependencies and environment reproducibility, I decided to make this post to talk about a very common file in Python projects that I see all around: the requirements.txt.
 
 A common step in setting up Python development environments is to install dependencies. This step is often performed as follows:
 
@@ -48,11 +48,11 @@ pandas>=0.18.1
 serenata-toolbox
 ```
 
-We have several important information, let’s go over it line by line:
+We have several important pieces of information, let’s go over it line by line:
 
 - `-e git+https://github.com/jtemporal/caipyra.git@master#egg=caipyra`: This way we were able to install Python packages that are available on GitHub but not on PyPI. This is a really cool tip when, for example, you need the development version of a library or when you prefer to use a fork instead of the traditional version of the package.
 - `seaborn==0.8.1`: We are installing version 0.8.1 of seaborn package. Fixing the version in this way is interesting because it ensures that your project will always be working since changes in the packages are indicated by the change in the version number.
-- `pandas>=0.18.1`: In the same way that the == sign defines a specific version to be installed, when we use the >= sign in this list, we are saying that we want to install a version of the library higher that is equals to 0.18.1 or higher than that. Interesting in this case is to note that you can define a range of versions, for example, `pandas>=0.15.0, <=0.18.1`.
+- `pandas>=0.18.1`: In the same way that the == sign defines a specific version to be installed, when we use the >= sign in this list, we are saying that we want to install a version of the library equal to or higher than 0.18.1. Interesting in this case is to note that you can define a range of versions, for example, `pandas>=0.15.0, <=0.18.1`.
 - `serenata-toolbox`: When we don’t specify a version, pip will always try to install the latest version available of the specified package.
 
 ## Creating your requirements.txt
@@ -88,7 +88,7 @@ And if you use `AGENTS.md`, here’s a block you can copy and paste in yours:
 - Don't change or remove existing version pins without asking.
 ```
 
-This will help any agent keep your dependencies to the `requirements.txt` instead of creating another dependency file. If starting with a new agent it will know to run the `pip install` correctly without loading in all the repo context in order to figure out what to do. And it also put some guardrails in place to avoid overwriting versions and the file itself.
+This will help any agent keep your dependencies to the `requirements.txt` instead of creating another dependency file. If starting with a new agent it will know to run the `pip install` correctly without loading in all the repo context in order to figure out what to do. And it also puts some guardrails in place to avoid overwriting versions and the file itself.
 
 Awesome right? Now just create dependency files for all projects 😜
 
@@ -102,4 +102,4 @@ Awesome right? Now just create dependency files for all projects 😜
 
 ## Thanks
 
-Thanks to friends who participated in the conversation about dependencies and environments reproducibility <3
+Thanks to friends who participated in the conversation about dependencies and environment reproducibility <3
