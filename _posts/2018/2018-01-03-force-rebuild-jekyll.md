@@ -59,3 +59,17 @@ ou se preferir editar a mensagem do commit no editor de texto:
 E é isso. Isso é o suficiente para forçar o processo do build novamente. Massa né? 😜
 
 ----
+
+## GitFichas
+
+{% assign ficha_url = "https://gitfichas.com/projects/051?utm_source=blog" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/051.svg" %}
+{% assign ficha_title = "GitFicha #051" %}
+{% assign ficha_description = "git commit --allow-empty" %}
+{% include ficha.html %}
+
+{% assign ficha_url = "https://gitfichas.com/projects/065?utm_source=blog" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/065.svg" %}
+{% assign ficha_title = "GitFicha #065" %}
+{% assign ficha_description = "git commit --allow-empty -m 'texto'" %}
+{% include ficha.html %}

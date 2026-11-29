@@ -187,3 +187,11 @@ Seguem mais umas dicas de documentações em português para você aprender sobr
 * [O diretório de fichas de estudo sobre git GitFichas](https://gitfichas.com)
 * [A documentação do GitHub sobre resolução de conflitos](https://docs.github.com/pt/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/about-merge-conflicts);
 * [O tutorial da Atlassian também sobre resolução de conflitos](https://www.atlassian.com/br/git/tutorials/using-branches/merge-conflicts).
+
+## GitFichas
+
+{% assign ficha_url = "https://gitfichas.com/projects/030?utm_source=blog" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/030.svg" %}
+{% assign ficha_title = "GitFicha #030" %}
+{% assign ficha_description = "O que é um conflito" %}
+{% include ficha.html %}

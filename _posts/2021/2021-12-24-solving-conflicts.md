@@ -189,3 +189,11 @@ Here are some more documentation and tips for you to learn about conflict resolu
 * [The git study cards repository GitFichas](https://gitfichas.com/en?utm_source=blog)
 * [GitHub's docs about conflict resolution](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/about-merge-conflicts);
 * [Atlassian's tutorial also about conflict resolution](https://www.atlassian.com/git/tutorials/using-branches/merge-conflicts).
+
+## GitFichas
+
+{% assign ficha_url = "https://gitfichas.com/en/030?utm_source=blog" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/030-en.svg" %}
+{% assign ficha_title = "GitFicha #030" %}
+{% assign ficha_description = "What is a conflict" %}
+{% include ficha.html %}

@@ -122,3 +122,11 @@ Here's a practical "recipe" for reverting a set of commits from the middle of hi
     ```bash
     git push
     ```
+
+## GitFichas
+
+{% assign ficha_url = "https://gitfichas.com/en/060?utm_source=blog" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/060-en.svg" %}
+{% assign ficha_title = "GitFicha #060" %}
+{% assign ficha_description = "git revert 09c6d68" %}
+{% include ficha.html %}

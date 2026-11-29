@@ -45,3 +45,11 @@ Now if we create the file `.gitkeep` inside `diretorio1`, git shows that there i
 ![exemplo 2](/images/gitkeep-exemplo-fig-2.webp)
 
 With this you can see how `.gitkeep` works and if you want to see it in practice, [this example is available in this GitHub repository](https://github.com/jtemporal/exemplo-pastas).
+
+## GitFichas
+
+{% assign ficha_url = "https://gitfichas.com/en/062?utm_source=blog" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/062-en.svg" %}
+{% assign ficha_title = "GitFicha #062" %}
+{% assign ficha_description = "What is the .gitkeep file" %}
+{% include ficha.html %}

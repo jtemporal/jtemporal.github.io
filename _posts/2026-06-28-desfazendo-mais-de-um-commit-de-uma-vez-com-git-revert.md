@@ -122,3 +122,11 @@ Aqui vai uma "receita" prática para reverter um conjunto de commits no meio do 
     ```bash
     git push
     ```
+
+## GitFichas
+
+{% assign ficha_url = "https://gitfichas.com/projects/060?utm_source=blog" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/060.svg" %}
+{% assign ficha_title = "GitFicha #060" %}
+{% assign ficha_description = "git revert 09c6d68" %}
+{% include ficha.html %}

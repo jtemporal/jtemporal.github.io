@@ -91,3 +91,11 @@ Nesta colinha você aprendeu que
 - Você pode reverter vários commits executando `git revert` para cada commit em sucessão.
 
 Agora vá lá e reverta alterações no seu repo.
+
+## GitFichas
+
+{% assign ficha_url = "https://gitfichas.com/projects/060?utm_source=blog" %}
+{% assign ficha_img = "https://gitfichas.com/assets/img/cards/060.svg" %}
+{% assign ficha_title = "GitFicha #060" %}
+{% assign ficha_description = "git revert 09c6d68" %}
+{% include ficha.html %}
