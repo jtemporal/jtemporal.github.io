@@ -11,6 +11,14 @@
   {% endif %}
 {% endfor %}
 
+{% if current_lang == "en" %}
+  {% assign load_more_label = "Load more" %}
+{% elsif current_lang == "fr" %}
+  {% assign load_more_label = "Charger plus" %}
+{% else %}
+  {% assign load_more_label = "Carregar mais" %}
+{% endif %}
+
 <div class="not-prose">
   <section class="mb-12">
     <div class="inline-block bg-on-surface px-3 py-1 font-label text-label-sm uppercase tracking-widest text-on-primary dark:bg-inverse-on-surface dark:text-inverse-surface">
@@ -32,10 +40,17 @@
 
   {% if longform_videos.size > 0 %}
     <section class="mb-16" id="full-videos" aria-label="{% if current_lang == 'en' %}Videos{% elsif current_lang == 'fr' %}Vidéos{% else %}Vídeos{% endif %}">
-      <div class="grid grid-cols-1 gap-8 md:grid-cols-2">
-        {% for post in longform_videos %}
-          {% include video-card.html post=post %}
-        {% endfor %}
+      <div data-load-more data-page-size="4">
+        <div class="grid grid-cols-1 gap-8 md:grid-cols-2" data-load-more-list>
+          {% for post in longform_videos %}
+            {% include video-card.html post=post %}
+          {% endfor %}
+        </div>
+        <nav class="mt-16 flex items-center justify-center gap-4" aria-label="{{ load_more_label }}" hidden data-load-more-nav>
+          <button type="button" class="rounded-full border border-outline-variant px-4 py-2 font-label text-sm transition-colors hover:border-primary hover:text-primary dark:border-outline" data-load-more-button>
+            {{ load_more_label }}
+          </button>
+        </nav>
       </div>
     </section>
   {% endif %}
@@ -45,10 +60,17 @@
       <h2 id="shorts-heading" class="mb-8 font-display text-headline-md text-on-surface dark:text-inverse-on-surface">
         Shorts
       </h2>
-      <div class="grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-6 xl:grid-cols-4">
-        {% for post in short_videos %}
-          {% include video-card.html post=post variant="short" %}
-        {% endfor %}
+      <div data-load-more data-page-size="4">
+        <div class="grid grid-cols-2 gap-4 md:gap-6 duo:grid-cols-4" data-load-more-list>
+          {% for post in short_videos %}
+            {% include video-card.html post=post variant="short" %}
+          {% endfor %}
+        </div>
+        <nav class="mt-16 flex items-center justify-center gap-4" aria-label="{{ load_more_label }}" hidden data-load-more-nav>
+          <button type="button" class="rounded-full border border-outline-variant px-4 py-2 font-label text-sm transition-colors hover:border-primary hover:text-primary dark:border-outline" data-load-more-button>
+            {{ load_more_label }}
+          </button>
+        </nav>
       </div>
     </section>
   {% endif %}

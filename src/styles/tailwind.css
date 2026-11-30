@@ -294,3 +294,8 @@
     width: 2.25rem;
   }
 }
+
+/* Tailwind's .flex on the cards wins over the hidden attribute otherwise */
+[data-load-more-list] > [hidden] {
+  display: none !important;
+}

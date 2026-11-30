@@ -99,6 +99,9 @@ module.exports = {
         'section-gap-md': '64px',
         'section-gap-lg': '80px',
       },
+      screens: {
+        duo: '600px',
+      },
       maxWidth: {
         container: '1120px',
         'container-wide': '1280px',

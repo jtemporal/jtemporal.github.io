@@ -7,6 +7,8 @@ permalink: "/videos/"
 lang: en
 hide_header: true
 hide_sidebar: true
+scripts:
+  - /assets/js/load-more.js
 translations:
   - lang: pt
     url: "/videos"
