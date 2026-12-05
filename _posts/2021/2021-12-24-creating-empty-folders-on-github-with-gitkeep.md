@@ -46,6 +46,12 @@ Now if we create the file `.gitkeep` inside `diretorio1`, git shows that there i
 
 With this you can see how `.gitkeep` works and if you want to see it in practice, [this example is available in this GitHub repository](https://github.com/jtemporal/exemplo-pastas).
 
+Prefer watching? Here’s a walkthrough of the same topic:
+
+<center>
+<iframe style="max-width:100%; width:560px; aspect-ratio:16/9; height:auto;" src="https://www.youtube.com/embed/dnGBpUlSV7U" title="How to keep empty folders in Git with .gitkeep" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</center>
+
 ## GitFichas
 
 {% assign ficha_url = "https://gitfichas.com/en/062?utm_source=blog" %}
