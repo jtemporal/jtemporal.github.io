@@ -26,6 +26,12 @@ Pois bem, a colinha de hoje é para mostrar dois truques que eu uso muito:
 
 Vamos ver esses dois casos com carinho.
 
+Prefere assistir? Aqui vai um vídeo sobre o mesmo tema:
+
+<center>
+<iframe style="max-width:100%; width:560px; aspect-ratio:16/9; height:auto;" src="https://www.youtube.com/embed/8nh0lXa1G7o" title="How to list and format Docker containers with docker ps" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</center>
+
 ## Filtrando a lista de containers
 
 Acho que o primeiro comando "mais avançado" que eu tive que fazer foi filtrar um conjunto de containers. Logo ao começar a mexer com Docker é muito comum ficar com o ambiente "sujo", ou seja, ter muitos containers com _status_ de `exited` parados sem serem removidos.
