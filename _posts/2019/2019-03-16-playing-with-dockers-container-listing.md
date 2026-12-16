@@ -29,6 +29,12 @@ If you use Docker, probably the third command you learned was to list containers
 
 Let's take a look at these two cases with care.
 
+Prefer watching? Here’s a walkthrough of the same topic:
+
+<center>
+<iframe style="max-width:100%; width:560px; aspect-ratio:16/9; height:auto;" src="https://www.youtube.com/embed/8nh0lXa1G7o" title="How to list and format Docker containers with docker ps" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</center>
+
 ## Filtering the container list
 
 I think the first "advanced" command I had to learn was filtering a set of containers. Soon after getting started with Docker it is very common to have a "dirty" environment, that is, to have many containers with exited status `exited` without being removed.
