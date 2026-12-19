@@ -33,6 +33,12 @@ Between mixing posts and capturing PRs, a bug had been created without the write
 
 But this is not the tale of that bug, this tale is about a change made after the bug was dealt with when the writer and her faithful helper bot started their quest...
 
+Prefer watching? Here’s a walkthrough of the same topic:
+
+<center>
+<iframe style="max-width:100%; width:560px; aspect-ratio:16/9; height:auto;" src="https://www.youtube.com/embed/mELLSSGZDVQ" title="The writer and the bot: a pull request fairy tale in the age of AI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</center>
+
 ## Something woke up the *ick* monster
 
 For the last eight or so posts, the writer had forgotten to set a variable that routes articles to their language-specific pages.
