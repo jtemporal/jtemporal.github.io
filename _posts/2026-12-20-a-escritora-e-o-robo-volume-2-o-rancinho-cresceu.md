@@ -26,6 +26,12 @@ O rancinho é o monstro que faz toda escritora (e desenvolvedora) querer mudar o
 
 <img alt="A escritora está sentada à mesa com uma caneca de café numa manhã nevada de inverno, com pisca-pisca ao redor da janela, enquanto o rancinho crescido, um monstro enorme, escuro e espinhoso de olhos vermelhos brilhantes, surge atrás dela ao lado de uma tela com um design geométrico e colorido do blog." src="/images/fairy-tale-volume-2/01-winter-morning-grown-ick.webp" class="img-post">
 
+Prefere assistir? Aqui vai um vídeo sobre o mesmo tema:
+
+<center>
+<iframe style="max-width:100%; width:560px; aspect-ratio:16/9; height:auto;" src="https://www.youtube.com/embed/MP8KOxSIy6Y" title="The writer and the bot, volume 2: the ick grows up" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</center>
+
 Só que a mágica da escritora também tinha mudado. O robô de confiança dela ganhou novos amigos: o Stitch, uma ferramenta do Google que transforma prints em mockups, e o Grok, um robô novo que constrói o que a escritora desenha.
 
 <img alt="A escritora sorri de braços abertos enquanto apresenta seus robôs amigos: o robô roxo de confiança flutuando acima, uma prancheta brilhante segurando um lápis e um robô esférico preto com um anel brilhante e o logo do Grok." src="/images/fairy-tale-volume-2/02-new-robot-friends-stitch-grok-v3.webp" class="img-post">
