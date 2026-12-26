@@ -26,6 +26,12 @@ It's the monster that makes every writer (and developer) want to change their wh
 
 <img alt="The writer sits at her desk with a mug of coffee on a snowy winter morning, fairy lights around the window, while the grown ick, a huge dark spiky monster with glowing red eyes, looms behind her next to a screen showing a colourful geometric blog design." src="/images/fairy-tale-volume-2/01-winter-morning-grown-ick.webp" class="img-post">
 
+Prefer watching? Here’s a walkthrough of the same topic:
+
+<center>
+<iframe style="max-width:100%; width:560px; aspect-ratio:16/9; height:auto;" src="https://www.youtube.com/embed/MP8KOxSIy6Y" title="The writer and the bot, volume 2: the ick grows up" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</center>
+
 But the writer's magic had changed too. Her trusty robot had new friends: Stitch, a Google tool that turns screenshots into mockups, and Grok, a new robot that builds what the writer draws.
 
 <img alt="The writer smiles with open arms as she introduces her robot friends: her trusty purple robot floating above, a glowing clipboard character holding a pencil, and a black spherical robot with a glowing ring and the Grok logo." src="/images/fairy-tale-volume-2/02-new-robot-friends-stitch-grok-v3.webp" class="img-post">
